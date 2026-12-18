@@ -1,0 +1,2 @@
+"""Leaf disease detection package."""
+

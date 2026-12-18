@@ -1,0 +1,35 @@
+<svg width="900" height="500" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .box { fill:#fff7e6; stroke:#bb8b00; stroke-width:2; rx:16; }
+    .arrow { stroke:#7f5a00; stroke-width:3; fill:none; marker-end:url(#head); }
+    .label { font: 15px sans-serif; fill:#3c2f1d; }
+  </style>
+  <defs>
+    <marker id="head" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#7f5a00"/>
+    </marker>
+  </defs>
+  <rect class="box" x="50" y="30" width="220" height="80"/>
+  <text x="160" y="70" text-anchor="middle" class="label">Input Leaf Image</text>
+  <rect class="box" x="300" y="30" width="220" height="80"/>
+  <text x="410" y="70" text-anchor="middle" class="label">CNN Encoder</text>
+  <rect class="box" x="550" y="30" width="220" height="80"/>
+  <text x="660" y="70" text-anchor="middle" class="label">Embedding Vector</text>
+
+  <rect class="box" x="300" y="150" width="220" height="80"/>
+  <text x="410" y="190" text-anchor="middle" class="label">Classifier Head</text>
+  <rect class="box" x="550" y="150" width="220" height="80"/>
+  <text x="660" y="190" text-anchor="middle" class="label">Prototype Matcher</text>
+  <rect class="box" x="300" y="280" width="220" height="80"/>
+  <text x="410" y="320" text-anchor="middle" class="label">Prediction Fusion</text>
+  <rect class="box" x="550" y="280" width="220" height="80"/>
+  <text x="660" y="320" text-anchor="middle" class="label">Result Output</text>
+
+  <line x1="270" y1="70" x2="300" y2="70" class="arrow"/>
+  <line x1="520" y1="70" x2="550" y2="70" class="arrow"/>
+  <line x1="430" y1="110" x2="430" y2="150" class="arrow"/>
+  <line x1="660" y1="110" x2="660" y2="150" class="arrow"/>
+  <line x1="430" y1="230" x2="430" y2="280" class="arrow"/>
+  <line x1="660" y1="230" x2="660" y2="280" class="arrow"/>
+  <line x1="520" y1="320" x2="550" y2="320" class="arrow"/>
+</svg>
